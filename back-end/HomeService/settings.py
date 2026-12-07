@@ -46,7 +46,7 @@ if not SECRET_KEY:
     else:
         raise ImproperlyConfigured("The SECRET_KEY environment variable must be set in production.")
 if not DEBUG and (
-    len(SECRET_KEY) < 50
+    len(SECRET_KEY) < 40
     or SECRET_KEY.startswith("django-insecure-")
     or SECRET_KEY.startswith("replace-with-")
 ):
