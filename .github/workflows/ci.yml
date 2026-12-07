@@ -73,7 +73,7 @@ jobs:
         run: npm ci
 
       - name: Run React tests
-        run: npm test -- --watchAll=false
+        run: npm test
 
       - name: Build React app
         run: npm run build
